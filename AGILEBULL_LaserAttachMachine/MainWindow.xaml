@@ -1,0 +1,90 @@
+﻿<Window x:Class="AGILEBULL_LaserAttachMachine.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AGILEBULL_LaserAttachMachine"
+        xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="768" Width="1366" WindowStyle="None" AllowsTransparency="True" Background="Transparent">
+    <shell:WindowChrome.WindowChrome>
+        <shell:WindowChrome CaptionHeight="32"
+            ResizeBorderThickness="6"  CornerRadius="0"/>
+    </shell:WindowChrome.WindowChrome>
+    <Window.Resources>
+        <Style  x:Key="RadiusBtn" TargetType="Button">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" CornerRadius="10" BorderThickness="{TemplateBinding BorderThickness}">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock FontFamily="Assert/Fonts/#iconfont" Text="{TemplateBinding Tag}" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="5" FontSize="28" />
+                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" Margin="10,0"/>
+                            </StackPanel>
+                            
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Setter Property="FontFamily" Value="Assert/Fonts/#iconfont"/>
+            <Setter Property ="FontSize" Value="16"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderBrush" Value="White"/>
+            <Setter Property="BorderThickness" Value="2"/>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="Orange"/>
+                    <Setter Property="Foreground" Value="Green"/>
+                    <Setter Property="FontSize" Value="20"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+    <Border BorderThickness="0" BorderBrush="#99CCFF" CornerRadius="5,5,5,5" Background="#99CCFF">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="32"/>
+                <RowDefinition Height="85"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="35"/>
+            </Grid.RowDefinitions>
+            <Border CornerRadius="5,5,0,0" Background="#A4BED9"/>
+            <TextBlock Text="底座锁附机" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="10,0,0,0" FontSize="18" Foreground="White" Width="150"/>
+            <StackPanel Orientation ="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                <Button Width="32" Height="30" HorizontalAlignment="Center" Margin="1" Background="Transparent" FontSize="20"
+                  Foreground="White" BorderBrush="#99CCFF" FontFamily="Assert/Fonts/#iconfont" Content="&#xe6c9;" 
+                        BorderThickness="0" shell:WindowChrome.IsHitTestVisibleInChrome="True" Click="Btn_Minisize_Click"/>
+                <Button Width="32" Height="30" HorizontalAlignment="Center" Margin="1" Background="Transparent" FontSize="20"
+                 Foreground="White" BorderBrush="#99CCFF" FontFamily="Assert/Fonts/#iconfont" Content="&#xe6c8;" 
+                        BorderThickness="0" shell:WindowChrome.IsHitTestVisibleInChrome="True" Click="ButtonMax_Click"/>
+                <Button Width="32" Height="30" HorizontalAlignment="Center" Margin="1" Background="Transparent" FontSize="20"
+                 Foreground="White" BorderBrush="#99CCFF" FontFamily="Assert/Fonts/#iconfont" Content="&#xe6cb;" 
+                        BorderThickness="0" shell:WindowChrome.IsHitTestVisibleInChrome="True" Click="Button_Click"/>
+            </StackPanel>
+            <Border Grid.Row="1" Background="#99CCFF">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="200"/>
+                        <ColumnDefinition Width="auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Image Source="/Assert/Images/Logo.png" Width="200" Height="85" Stretch="Uniform"/>
+                    <DockPanel HorizontalAlignment="Left" VerticalAlignment="Center" Grid.Column="1" Margin="180,0,0,0">
+                        <Button Width="100" Height="45" Margin="10" Background="#99CCFF" Content="主页" Style="{StaticResource ResourceKey=RadiusBtn}" Tag="&#xe6f5;"/>
+                        <Button Width="100" Height="45" Margin="10" Background="#99CCFF" Content="监控"  Style="{StaticResource ResourceKey=RadiusBtn}" Tag="&#xe704;"/>
+                        <Button Width="100" Height="45" Margin="10" Background="#99CCFF" Content="参数"  Style="{StaticResource ResourceKey=RadiusBtn}" Tag="&#xe73a;"/>
+                        <Button Width="100" Height="45" Margin="10" Background="#99CCFF" Content="配方" Style="{StaticResource ResourceKey=RadiusBtn}" Tag="&#xe755;"/>
+                        <Button Width="100" Height="45" Margin="10" Background="#99CCFF" Content="语言" Style="{StaticResource ResourceKey=RadiusBtn}" Tag="&#xe71f;"/>
+                    </DockPanel>
+                    <DockPanel HorizontalAlignment="Right" DockPanel.Dock="Right" Grid.Column="2">
+                        <Button Width="100" Height="45" Margin="20,0" Background="#99CCFF" Content="登录" Style="{StaticResource ResourceKey=RadiusBtn}" HorizontalAlignment="Right"  Tag="&#xe605;"/>
+                        <Button Width="100" Height="45" Margin="20,0" Background="#99CCFF" Content="退出" Style="{StaticResource ResourceKey=RadiusBtn}" HorizontalAlignment="Right"  Tag="&#xe6ec;"/>
+
+                    </DockPanel>
+                </Grid>
+            </Border>
+            
+        </Grid>
+    </Border>
+
+</Window>
