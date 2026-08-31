@@ -8,6 +8,7 @@
             <ResourceDictionary.MergedDictionaries>
                 <ResourceDictionary Source="pack://application:,,,/HandyControl;component/Themes/SkinDefault.xaml"/>
                 <ResourceDictionary Source="pack://application:,,,/HandyControl;component/Themes/Theme.xaml"/>
+                <ResourceDictionary Source="/Common/RadiusButtonStyle.xaml"/>
                 <ResourceDictionary>
                     <SolidColorBrush x:Key="TitleBarBackground" Color="#1E1E1E" />
                     <SolidColorBrush x:Key="ToolBarBackground" Color="#2D2D30" />
