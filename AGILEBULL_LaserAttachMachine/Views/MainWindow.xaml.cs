@@ -25,12 +25,16 @@ namespace AGILEBULL_LaserAttachMachine
 
         private void Button_Click(object sender, RoutedEventArgs e)
         {
-            this.Close();
+            if (MessageBox.Show("确定关闭软件?", "提示", MessageBoxButton.OKCancel, MessageBoxImage.Question) == MessageBoxResult.OK)
+            {
+                this.Close();
+            }
+            
         }
 
         private void ButtonMax_Click(object sender, RoutedEventArgs e)
         {
-            this.WindowState = WindowState.Maximized;
+            this.WindowState = this.WindowState == WindowState.Maximized? WindowState.Normal: WindowState.Maximized;
         }
 
         private void Btn_Minisize_Click(object sender, RoutedEventArgs e)
