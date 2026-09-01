@@ -23,7 +23,7 @@
                                 <TextBlock FontFamily="/Assert/Fonts/#iconfont" Text="{TemplateBinding Tag}" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="5" FontSize="18" />
                                 <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" Margin="10,0"/>
                             </StackPanel>
-                            
+
                         </Border>
                     </ControlTemplate>
                 </Setter.Value>
@@ -81,28 +81,28 @@
             <Border CornerRadius="5,5,0,0" Background="{StaticResource TitleBarBackground}"/>
             <TextBlock Text="捷牛科技-底座锁附机" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="10,0,0,0" FontSize="18" Foreground="White"/>
             <StackPanel Orientation ="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
-                <Button Width="34" Height="30" HorizontalAlignment="Center" Margin="1" Background="Transparent" FontSize="20"
-                  Foreground="White" BorderBrush="#99CCFF" FontFamily="/Assert/Fonts/#iconfont" Content="&#xe6c9;" 
+                <Button Width="34" Height="30" HorizontalAlignment="Center" Margin="1" Background="Transparent" FontSize="20" Padding="1"
+                  Foreground="White" BorderBrush="#99CCFF" FontFamily="/Assert/Fonts/#iconfont" Content="&#xe6c9;"
                         BorderThickness="0" shell:WindowChrome.IsHitTestVisibleInChrome="True" Click="Btn_Minisize_Click"/>
-                <Button Width="34" Height="30" HorizontalAlignment="Center" Margin="1" Background="Transparent" FontSize="20"
+                <Button Width="34" Height="30" HorizontalAlignment="Center" Margin="1" Background="Transparent" FontSize="20" Padding="1"
                  Foreground="White" BorderBrush="#99CCFF" FontFamily="/Assert/Fonts/#iconfont" Content="&#xe718;" 
                         BorderThickness="0" shell:WindowChrome.IsHitTestVisibleInChrome="True" Click="ButtonMax_Click"/>
-                <Button Width="34" Height="30" HorizontalAlignment="Center" Margin="1" Background="Transparent" FontSize="20"
+                <Button Width="34" Height="30" Margin="1" Background="Transparent" FontSize="20" Padding="1"
                  Foreground="White" BorderBrush="#99CCFF" FontFamily="/Assert/Fonts/#iconfont" Content="&#xe6cb;" 
                         BorderThickness="0" shell:WindowChrome.IsHitTestVisibleInChrome="True" Click="Button_Click"/>
             </StackPanel>
             <Border Grid.Row="1" Background="{StaticResource ToolBarBackground}">
                 <Grid>
                     <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="200"/>
+                        <ColumnDefinition Width="220"/>
                         <ColumnDefinition Width="auto"/>
                         <ColumnDefinition Width="*"/>
                     </Grid.ColumnDefinitions>
-                    <Image Source="/Assert/Images/Logo.png" Width="200" Height="85" Stretch="Uniform"/>
-                    <DockPanel HorizontalAlignment="Left" VerticalAlignment="Center" Grid.Column="1" Margin="180,0,0,0">
-                        <RadioButton Width="90" Height="35" Margin="10" Background="{StaticResource ContentBackground}" Content="主页" IsChecked="True" Style="{StaticResource radiobtn}" Tag="&#xe6f5;"  BorderBrush="White" BorderThickness="1.5"/>
+                    <Image Source="/Assert/Images/Logo3.png" Width="220" Height="65" Stretch="Uniform"/>
+                    <DockPanel HorizontalAlignment="Left" VerticalAlignment="Center" Grid.Column="1" Margin="160,0,0,0">
+                        <RadioButton Width="90" Height="35" Margin="10" Background="{StaticResource ContentBackground}" Content="主页" IsChecked="True" Style="{StaticResource radiobtn}" Tag="&#xe6f5;"  BorderBrush="White" BorderThickness="1.5" Checked="RadioButton_Checked"/>
                         <RadioButton Width="90" Height="35" Margin="10" Background="{StaticResource ContentBackground}" Content="监控"  Style="{StaticResource radiobtn}" Tag="&#xe704;" BorderBrush="White" BorderThickness="1.5"/>
-                        <RadioButton Width="90" Height="35" Margin="10" Background="{StaticResource ContentBackground}" Content="参数"  Style="{StaticResource radiobtn}" Tag="&#xe73a;" BorderBrush="White" BorderThickness="1.5"/>
+                        <RadioButton Width="90" Height="35" Margin="10" Background="{StaticResource ContentBackground}" Content="参数"  Style="{StaticResource radiobtn}" Tag="&#xe73a;" BorderBrush="White" BorderThickness="1.5" Checked="RadioButton_Checked_1"/>
                         <RadioButton Width="90" Height="35" Margin="10" Background="{StaticResource ContentBackground}" Content="配方" Style="{StaticResource radiobtn}" Tag="&#xe755;" BorderBrush="White" BorderThickness="1.5"/>
                         <RadioButton Width="90" Height="35" Margin="10"  Background="{StaticResource ContentBackground}" Content="语言" Style="{StaticResource  radiobtn}" Tag="&#xe71f;" BorderBrush="White" BorderThickness="1.5"/>
                     </DockPanel>
@@ -118,7 +118,7 @@
                     <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
                         <TextBlock Text="&#xe623;" FontFamily="/Assert/Fonts/#iconfont" Foreground="White" VerticalAlignment="Center" Margin="5" FontSize="18"/>
                         <TextBlock Text="操作员" VerticalAlignment="Center" Foreground="White" Margin="5"/>
-                        <hc:Divider Foreground="Red" Orientation="Vertical" LineStroke="White" LineStrokeThickness="1" Margin="5"/>
+                        <!--<hc:Divider Foreground="Red" Orientation="Vertical" LineStroke="White" LineStrokeThickness="1" Margin="5"/>-->
                         <TextBlock Text="运控控制卡: " Foreground="White" FontSize="14" Margin="60,0,5,0" VerticalAlignment ="Center"/>
                         <TextBlock Text="&#xe646;" FontFamily="/Assert/Fonts/#iconfont" FontSize="18" Foreground="Green" Width="30" TextAlignment="Center" VerticalAlignment="Center"/>
                         <TextBlock Text="光源控制器: " Foreground="White" FontSize="14" Margin="20,0,5,0" VerticalAlignment ="Center"/>
@@ -134,6 +134,7 @@
                     <TextBlock Text="1.0.0.1" Foreground="White" VerticalAlignment="Center" Margin="5"/>
                 </StackPanel>
             </DockPanel>
+            <Frame x:Name="MainNavigation" Grid.Row="2" NavigationUIVisibility="Hidden"/>
         </Grid>
     </Border>
 

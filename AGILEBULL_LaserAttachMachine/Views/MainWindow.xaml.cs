@@ -1,4 +1,5 @@
-﻿using System.Text;
+﻿using AGILEBULL_LaserAttachMachine.Views;
+using System.Text;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
@@ -19,6 +20,7 @@ namespace AGILEBULL_LaserAttachMachine
         public MainWindow()
         {
             InitializeComponent();
+            RadioButton_Checked(null,null);
         }
 
         private void Button_Click(object sender, RoutedEventArgs e)
@@ -34,6 +36,20 @@ namespace AGILEBULL_LaserAttachMachine
         private void Btn_Minisize_Click(object sender, RoutedEventArgs e)
         {
             this.WindowState= WindowState.Minimized;
+        }
+
+        private void RadioButton_Checked(object sender, RoutedEventArgs e)
+        {
+            if (MainNavigation == null)
+            {
+                return;
+            }
+            MainNavigation.Navigate(new MainRunPage());
+        }
+
+        private void RadioButton_Checked_1(object sender, RoutedEventArgs e)
+        {
+            MainNavigation.Navigate(new ParameterPage());
         }
     }
 }
